@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Épure · Agence d'automatisation et d'agents IA à Toulouse</title>
+  <meta name="description" content="Épure automatise les tâches répétitives de votre entreprise : factures, emails, plannings, heures des salariés, agents IA et logiciels sur-mesure. Appel de 30 minutes offert." />
+  <meta property="og:title" content="Épure · Votre agence IA pour automatiser votre activité" />
+  <meta property="og:description" content="Automatisation, agents IA et outils sur-mesure pour faire gagner du temps à votre entreprise." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#F3F1EB" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,600;12..96,700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=55" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- Icônes réutilisées -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.760-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.070c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.870.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.650-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.89-9.88 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41Z"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 20 20"><rect x="3" y="4.5" width="14" height="12.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 8.5h14M7 2.8v3.2M13 2.8v3.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 20 20"><path d="M4 10h11m-4-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 20 20"><path d="m5.5 10.4 3 3 6-6.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <!-- ========== NAVIGATION (flottante, se cache quand on descend) ========== -->
+  <header class="nav" id="nav">
+    <div class="nav__pill">
+      <a href="#top" class="logo" aria-label="Épure, retour en haut">
+        <span class="logo__e">é</span>pure
+      </a>
+
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="#solutions">Solutions</a>
+        <a href="#methode">Méthode</a>
+        <a href="#fondateur">Fondateur</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav__right">
+        <a href="#rdv" class="btn btn--green btn--sm nav__cta">
+          <svg class="ico" aria-hidden="true"><use href="#i-cal" /></svg>
+          <span>Réserver<span class="nav__cta-long"> mon appel</span></span>
+        </a>
+        <a class="wa" data-whatsapp href="#" target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp">
+          <svg aria-hidden="true"><use href="#i-wa" /></svg>
+        </a>
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+
+      <div class="mobile-menu" id="mobile-menu" hidden>
+        <a href="#solutions">Solutions</a>
+        <a href="#methode">Méthode</a>
+        <a href="#fondateur">Fondateur</a>
+        <a href="#faq">FAQ</a>
+        <a href="#rdv" class="btn btn--green">Réserver mon appel</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <p class="hero__kicker reveal">Agence d'automatisation · Toulouse</p>
+
+        <h1 class="hero__title">
+          <span class="line"><span><span class="hl">Automatisez</span> ce qui</span></span>
+          <span class="line"><span>vous ralentit.</span></span>
+        </h1>
+
+        <p class="hero__lead reveal" style="--d:.25s">
+          Factures, emails, plannings, heures et paie des salariés&nbsp;:
+          nous confions à l'IA le travail répétitif de votre entreprise,
+          directement dans les outils que vous utilisez déjà.
+        </p>
+
+        <div class="hero__cta reveal" style="--d:.45s">
+          <a href="#rdv" class="btn btn--ink btn--lg">
+            Réserver mon audit offert
+            <svg class="ico" aria-hidden="true"><use href="#i-arrow" /></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CE QUI VOUS FAIT PERDRE DU TEMPS ========== -->
+    <section class="section pains">
+      <div class="container">
+        <h2 class="title reveal">Combien d'heures partent<br />chaque semaine dans <span class="hl">la répétition&nbsp;?</span></h2>
+
+        <ol class="pains__list">
+          <li class="pain">
+            <span class="pain__num">01</span>
+            <h3>Les mêmes tâches, semaine après semaine.</h3>
+            <p>Ressaisir des factures, copier des données d'un fichier à l'autre, préparer le même tableau chaque lundi. Des heures qui ne font pas avancer l'entreprise.</p>
+          </li>
+          <li class="pain">
+            <span class="pain__num">02</span>
+            <h3>Des emails qui s'accumulent plus vite qu'ils ne partent.</h3>
+            <p>Demandes de devis, questions clients, relances&nbsp;: tout passe par vous, et rien n'avance quand vous n'êtes pas là.</p>
+          </li>
+          <li class="pain">
+            <span class="pain__num">03</span>
+            <h3>Le planning et les heures de l'équipe, à refaire sans cesse.</h3>
+            <p>Un salarié absent, un congé, un remplacement&nbsp;: tout est à recaler. Puis en fin de mois, il faut recompter les heures supp une par une pour la paie.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== SOLUTIONS ========== -->
+    <section class="section solutions" id="solutions">
+      <div class="container">
+        <div class="center-head">
+          <h2 class="title reveal">Le travail répétitif<br /><span class="hl">se fait sans vous.</span></h2>
+          <p class="lead reveal">On part d'une tâche précise qui vous coûte du temps, on l'automatise dans vos outils, puis on passe à la suivante.</p>
+        </div>
+
+        <svg class="branches" viewBox="0 0 1176 110" preserveAspectRatio="none" aria-hidden="true">
+          <path pathLength="1" d="M588 0 V40 Q588 52 576 52 H200 Q188 52 188 64 V104" />
+          <path pathLength="1" d="M588 0 V104" />
+          <path pathLength="1" d="M588 0 V40 Q588 52 600 52 H976 Q988 52 988 64 V104" />
+        </svg>
+
+        <div class="sol">
+          <!-- 01 -->
+          <article class="sol__card reveal">
+            <p class="kicker">01 · Automatisations</p>
+            <h3>Vos tâches répétitives tournent toutes seules.</h3>
+            <p class="sol__text">Factures, relances, plannings, heures supplémentaires, saisie&nbsp;: le travail est fait en arrière-plan, et seuls les cas douteux arrivent jusqu'à vous.</p>
+            <div class="sol__visual" aria-hidden="true">
+              <div class="safari">
+                <div class="safari__bar">
+                  <span class="safari__dots"><i></i><i></i><i></i></span>
+                  <span class="safari__url"><svg viewBox="0 0 12 12"><rect x="2.5" y="5.2" width="7" height="5.3" rx="1.2"/><path d="M4 5.2V4a2 2 0 0 1 4 0v1.2"/></svg>app.epure.fr</span>
+                </div>
+                <div class="safari__screen">
+                  <div class="auto">
+                    <p class="auto__head"><b>Automatisations</b><span class="auto__live"><i></i>Actif</span></p>
+                    <ul>
+                      <li style="--k:0"><i></i><span>Facture F-0418 saisie en compta</span><time>08:12</time></li>
+                      <li style="--k:1"><i></i><span>Relance envoyée à Martin SARL</span><time>08:15</time></li>
+                      <li style="--k:2"><i></i><span>Rapport du lundi envoyé</span><time>08:30</time></li>
+                      <li style="--k:3"><i></i><span>Devis n°212 prêt à valider</span><time>08:41</time></li>
+                      <li style="--k:4"><i></i><span>Planning de l'équipe envoyé</span><time>08:50</time></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 -->
+          <article class="sol__card reveal" style="--d:.1s">
+            <p class="kicker">02 · Agents IA</p>
+            <h3>Un assistant qui répond à vos clients, jour et nuit.</h3>
+            <p class="sol__text">Sur votre site ou WhatsApp, il comprend la demande, donne vos tarifs, réserve dans votre agenda et envoie la confirmation. Un cas délicat&nbsp;? Il passe la main à un humain.</p>
+            <div class="sol__visual" aria-hidden="true">
+              <div class="safari">
+                <div class="safari__bar">
+                  <span class="safari__dots"><i></i><i></i><i></i></span>
+                  <span class="safari__url"><svg viewBox="0 0 12 12"><rect x="2.5" y="5.2" width="7" height="5.3" rx="1.2"/><path d="M4 5.2V4a2 2 0 0 1 4 0v1.2"/></svg>votre-site.fr</span>
+                </div>
+                <div class="safari__screen safari__screen--site">
+                  <div class="site">
+                    <span class="site__logo"></span>
+                    <span class="site__line site__line--lg"></span>
+                    <span class="site__line"></span>
+                    <span class="site__line site__line--sm"></span>
+                    <span class="site__btn"></span>
+                  </div>
+                  <div class="chat">
+                    <p class="chat__head"><span class="chat__avatar">e</span><b>Assistant</b><span class="chat__on"><i></i>en ligne</span></p>
+                    <div class="chat__body">
+                      <p class="msg msg--in" style="--k:0">Bonjour, j'ai une fuite sous l'évier depuis ce matin. Vous pouvez passer&nbsp;?</p>
+                      <p class="msg msg--out" style="--k:1">Bonjour&nbsp;! Ça coule en continu ou c'est un goutte-à-goutte&nbsp;?</p>
+                      <p class="msg msg--in" style="--k:2">Goutte-à-goutte. Je suis à Saint-Cyprien.</p>
+                      <p class="msg msg--out" style="--k:3">Un technicien peut venir demain à 9&nbsp;h ou 14&nbsp;h. Déplacement 49&nbsp;€, devis sur place.</p>
+                      <p class="msg msg--in" style="--k:4">14 h, parfait&nbsp;!</p>
+                      <p class="msg msg--out" style="--k:5">C'est réservé. Vous recevrez un SMS de rappel la veille.</p>
+                      <p class="msg msg--done" style="--k:6"><svg><use href="#i-check" /></svg>RDV confirmé · mer. 14:00</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article class="sol__card reveal" style="--d:.2s">
+            <p class="kicker">03 · Sur-mesure</p>
+            <h3>Un seul endroit pour toutes vos données.</h3>
+            <p class="sol__text">Quand aucun outil ne colle à votre façon de travailler, on construit le vôtre et on le branche sur l'existant.</p>
+            <div class="sol__visual sol__visual--grid" aria-hidden="true">
+              <!-- Faisceaux animés : vos outils → Épure → vos outils -->
+              <div class="beams" data-beams>
+                <div class="beams__col">
+                  <span class="beam-node" data-beam-from><span class="beam-node__ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="6.5" width="3.6" height="11.5" rx="1.2" fill="#4285F4"/><rect x="16.9" y="6.5" width="3.6" height="11.5" rx="1.2" fill="#34A853"/><path d="M5.2 7.6 12 12.8l6.8-5.2" fill="none" stroke="#EA4335" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.6 7.1l1.6-1.1" stroke="#FBBC04" stroke-width="3" stroke-linecap="round"/></svg></span><small>Gmail</small></span>
+                  <span class="beam-node" data-beam-from><span class="beam-node__ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4" fill="#1D6F42"/><path d="m9 8.5 6 7m0-7-6 7" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></span><small>Excel</small></span>
+                  <span class="beam-node" data-beam-from><span class="beam-node__ico"><svg viewBox="0 0 24 24"><path d="M8.4 4h7.2l6.2 10.6h-7.2Z" fill="#FFBA00"/><path d="M8.4 4 2.2 14.6l3.6 6.1L12 10.1Z" fill="#0F9D58"/><path d="M5.8 20.7h12.4l3.6-6.1H9.4Z" fill="#4285F4"/></svg></span><small>Drive</small></span>
+                </div>
+                <span class="beam-core" data-beam-core><span class="logo__e">é</span></span>
+                <div class="beams__col">
+                  <span class="beam-node" data-beam-to><span class="beam-node__ico"><svg viewBox="0 0 24 24"><rect x="2.8" y="9" width="9" height="3.6" rx="1.8" fill="#36C5F0"/><rect x="12" y="2.8" width="3.6" height="9" rx="1.8" fill="#2EB67D"/><rect x="12.2" y="11.4" width="9" height="3.6" rx="1.8" fill="#ECB22E"/><rect x="8.4" y="12.2" width="3.6" height="9" rx="1.8" fill="#E01E5A"/></svg></span><small>Slack</small></span>
+                  <span class="beam-node" data-beam-to><span class="beam-node__ico"><svg viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="17" rx="3.2" fill="#fff" stroke="#0C1B36" stroke-width="1.6"/><path d="M9 16.5v-9l6 9v-9" fill="none" stroke="#0C1B36" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><small>Notion</small></span>
+                  <span class="beam-node" data-beam-to><span class="beam-node__ico beam-node__ico--wa"><svg viewBox="0 0 24 24"><use href="#i-wa" /></svg></span><small>WhatsApp</small></span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="figures">
+          <div class="figure reveal">
+            <b><span class="count" data-count="30">0</span> min</b>
+            <span>d'appel offert pour faire le point</span>
+          </div>
+          <div class="figure reveal" style="--d:.1s">
+            <b><span class="count" data-count="24">0</span> h</b>
+            <span>pour un premier retour</span>
+          </div>
+          <p class="figures__text reveal" style="--d:.2s">Un appel suffit pour repérer ce qui vous fait perdre le plus de temps, et ce qu'on peut automatiser en premier.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXEMPLE (fond sombre, cartes empilées) ========== -->
+    <section class="section section--ink" id="exemple">
+      <div class="container">
+        <div class="center-head">
+          <p class="kicker kicker--dark reveal">Exemples types</p>
+          <h2 class="title reveal">Cinq cas concrets,<br /><span class="hl">cinq façons de gagner du temps.</span></h2>
+          <p class="lead reveal">D'abord ce que le travail répétitif vous coûte, puis ce que nous mettons en place selon l'endroit où part votre temps.</p>
+        </div>
+
+        <div class="stack">
+          <article class="stack__card" style="--i:0">
+            <div class="stack__copy">
+              <span class="stack__num">01 · Le calcul</span>
+              <h3>20&nbsp;h par semaine, c'est plus de 20&nbsp;000&nbsp;€ par an.</h3>
+              <p>Prenez une entreprise où l'équipe passe 20&nbsp;heures par semaine à saisir des factures, relancer des clients et refaire le planning. À 20&nbsp;€ de l'heure, ce sont 400&nbsp;€ qui partent chaque semaine dans des tâches qu'une automatisation peut faire à sa place.</p>
+              <ul class="ticks">
+                <li>20&nbsp;h × 20&nbsp;€ = 400&nbsp;€ par semaine</li>
+                <li>400&nbsp;€ × 52 semaines = 20&nbsp;800&nbsp;€ par an</li>
+                <li>Le calcul pour votre entreprise, fait ensemble pendant l'appel</li>
+              </ul>
+            </div>
+            <div class="stack__visual">
+              <div class="calc">
+                <p class="calc__head" aria-hidden="true"><span>Le calcul</span><span>Exemple</span></p>
+                <dl class="calc__rows" aria-hidden="true">
+                  <div style="--k:0"><dt>Tâches répétitives</dt><dd>20 h / semaine</dd></div>
+                  <div style="--k:1"><dt>Coût d'une heure</dt><dd>20 €</dd></div>
+                  <div style="--k:2"><dt>Par semaine</dt><dd>400 €</dd></div>
+                  <div style="--k:3"><dt>Par mois</dt><dd>≈ 1 730 €</dd></div>
+                </dl>
+                <div class="calc__total" aria-hidden="true"><span>Par an</span><b>20 800 €</b></div>
+                <a href="#rdv" class="calc__cta">
+                  <svg width="15" height="15" aria-hidden="true"><use href="#i-cal" /></svg>
+                  Faire mon calcul pendant l'appel
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="stack__card" style="--i:1">
+            <div class="stack__copy">
+              <span class="stack__num">02 · Assistant IA</span>
+              <h3>Un assistant qui répond, qualifie et prend rendez-vous.</h3>
+              <p>Prenez une entreprise de rénovation qui reçoit ses demandes par formulaire, souvent le soir. Le temps de rappeler le lendemain, le client a parfois signé ailleurs. Avec un assistant sur le site, la réponse part tout de suite&nbsp;: il pose les bonnes questions et cale la visite.</p>
+              <ul class="ticks">
+                <li>Réponse en moins d'une minute, même à 23&nbsp;h</li>
+                <li>Projet, budget et délai récupérés automatiquement</li>
+                <li>Visite de chantier posée directement dans l'agenda</li>
+              </ul>
+            </div>
+            <div class="stack__visual" aria-hidden="true">
+              <div class="prospect">
+                <div class="prospect__head"><span class="prospect__dot"></span>Nouvelle demande · votre-site.fr<time>23:14</time></div>
+                <p class="prospect__name">Claire M.<span>Rénovation salle de bain</span></p>
+                <dl class="prospect__grid">
+                  <div style="--k:0"><dt>Surface</dt><dd>6 m²</dd></div>
+                  <div style="--k:1"><dt>Budget</dt><dd>8 – 12 k€</dd></div>
+                  <div style="--k:2"><dt>Délai</dt><dd>Avant mars</dd></div>
+                  <div style="--k:3"><dt>Ville</dt><dd>Toulouse</dd></div>
+                </dl>
+                <div class="prospect__visit"><svg width="15" height="15"><use href="#i-cal" /></svg>Visite réservée · jeu. 14:00</div>
+                <span class="prospect__tag">Qualifié</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="stack__card" style="--i:2">
+            <div class="stack__copy">
+              <span class="stack__num">03 · Agenda</span>
+              <h3>L'agenda se remplit et se réorganise tout seul.</h3>
+              <p>Prenez une entreprise d'intervention à domicile avec douze techniciens. Le gérant passe ses matinées au téléphone à caler, confirmer et replanifier. Avec un agenda automatisé, les clients réservent eux-mêmes et l'assistant gère confirmations, rappels et imprévus.</p>
+              <ul class="ticks">
+                <li>Jusqu'à 10&nbsp;h par semaine rendues au gérant (estimation)</li>
+                <li>Rappel envoyé la veille pour limiter les rendez-vous manqués</li>
+                <li>Planning recalculé dès qu'un technicien est absent</li>
+              </ul>
+            </div>
+            <div class="stack__visual" aria-hidden="true">
+              <div class="agenda">
+                <div class="agenda__days"><span>Lun</span><span>Mar</span><span>Mer</span><span>Jeu</span><span>Ven</span></div>
+                <div class="agenda__grid">
+                  <span class="ev" style="--c:1; --r:1; --h:2">Dupont</span>
+                  <span class="ev ev--new" style="--c:1; --r:4; --h:2; --k:0">Martin</span>
+                  <span class="ev" style="--c:2; --r:1; --h:1">Leroy</span>
+                  <span class="ev" style="--c:2; --r:3; --h:3">Chantier Blanc</span>
+                  <span class="ev" style="--c:3; --r:1; --h:2">Garcia</span>
+                  <span class="ev ev--new" style="--c:3; --r:4; --h:2; --k:1">Petit</span>
+                  <span class="ev" style="--c:4; --r:1; --h:2">Moreau</span>
+                  <span class="ev ev--moved" style="--c:4; --r:4; --h:2; --k:2">Bernard</span>
+                  <span class="ev" style="--c:5; --r:2; --h:2">Roux</span>
+                  <span class="ev ev--new" style="--c:5; --r:5; --h:1; --k:3">Faure</span>
+                </div>
+                <p class="agenda__legend"><span><i></i>Réservé en ligne</span><span><i class="is-moved"></i>Déplacé automatiquement</span></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="stack__card" style="--i:3">
+            <div class="stack__copy">
+              <span class="stack__num">04 · Emails</span>
+              <h3>Une boîte mail déjà triée quand vous l'ouvrez.</h3>
+              <p>Prenez un cabinet comptable qui reçoit plus de 150 emails par jour&nbsp;: pièces clients, questions, relances, publicités. Tout arrive au même endroit. Une fois automatisé, chaque email est lu, classé, et les réponses courantes sont prêtes à partir.</p>
+              <ul class="ticks">
+                <li>Chaque email étiqueté et rangé automatiquement</li>
+                <li>Brouillon de réponse prêt pour les demandes courantes</li>
+                <li>Urgences remontées tout de suite sur WhatsApp</li>
+              </ul>
+            </div>
+            <div class="stack__visual" aria-hidden="true">
+              <div class="inbox">
+                <div class="inbox__head"><b>Boîte de réception</b><span><i></i>148 triés ce jour</span></div>
+                <ul>
+                  <li style="--k:0"><span class="inbox__av">D</span><p><b>SARL Dumas</b>Facture janvier en pièce jointe</p><em class="tag tag--green">Facture</em></li>
+                  <li style="--k:1"><span class="inbox__av">R</span><p><b>Mme Roux</b>Courrier des impôts reçu ce matin</p><em class="tag tag--red">Urgent</em></li>
+                  <li style="--k:2"><span class="inbox__av">P</span><p><b>M. Petit</b>Question sur ma note de frais</p><em class="tag tag--line">Brouillon prêt</em></li>
+                  <li style="--k:3"><span class="inbox__av">B</span><p><b>Banque</b>Votre relevé de novembre</p><em class="tag tag--soft">Classé</em></li>
+                  <li class="is-archived" style="--k:4"><span class="inbox__av">N</span><p><b>Newsletter</b>-50 % ce week-end seulement</p><em class="tag tag--soft">Archivé</em></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="stack__card" style="--i:4">
+            <div class="stack__copy">
+              <span class="stack__num">05 · Équipe</span>
+              <h3>Planning, heures et paie de vos employés, sans tableur.</h3>
+              <p>Prenez une boulangerie-traiteur de quatorze salariés. Chaque fin de mois, la gérante recompte les heures sur papier, calcule les heures supplémentaires et renvoie tout au comptable. Une fois automatisé, l'équipe pointe depuis son téléphone et le reste se fait tout seul.</p>
+              <ul class="ticks">
+                <li>Planning de l'équipe construit avec les congés et absences</li>
+                <li>Heures et heures supplémentaires calculées chaque semaine</li>
+                <li>Éléments de paie envoyés au comptable en fin de mois</li>
+              </ul>
+            </div>
+            <div class="stack__visual" aria-hidden="true">
+              <div class="team">
+                <div class="team__head"><b>Équipe · Novembre</b><span>14 salariés</span></div>
+                <div class="team__row team__row--labels"><span>Salarié</span><span>Heures</span><span>Supp.</span></div>
+                <div class="team__row" style="--k:0"><span class="team__who"><i>JB</i><b>Julie B.<small>Vente</small></b></span><span>151 h</span><em class="tag tag--soft">0 h</em></div>
+                <div class="team__row" style="--k:1"><span class="team__who"><i>KA</i><b>Karim A.<small>Boulanger</small></b></span><span>168 h</span><em class="tag tag--green">+17 h</em></div>
+                <div class="team__row" style="--k:2"><span class="team__who"><i>SL</i><b>Sophie L.<small>Traiteur</small></b></span><span>160 h</span><em class="tag tag--green">+9 h</em></div>
+                <div class="team__row" style="--k:3"><span class="team__who"><i>TR</i><b>Thomas R.<small>Apprenti</small></b></span><span>130 h</span><em class="tag tag--line">Congé 3 j</em></div>
+                <div class="team__foot"><svg width="15" height="15"><use href="#i-check" /></svg>Éléments de paie envoyés au comptable · 30/11</div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="stack__note">Exemples types inspirés de situations courantes, pas des témoignages clients. Les chiffres sont des estimations et varient selon chaque entreprise.</p>
+      </div>
+    </section>
+
+    <!-- ========== MÉTHODE ========== -->
+    <section class="section" id="methode">
+      <div class="container">
+        <div class="center-head">
+          <h2 class="title reveal">Quatre étapes pour<br /><span class="hl">récupérer vos heures.</span></h2>
+          <p class="lead reveal">Un appel pour comprendre, un plan chiffré, un test sur vos vraies données, puis la mise en service. Vous validez chaque étape avant de passer à la suivante.</p>
+        </div>
+
+        <ol class="method">
+          <!-- 01 -->
+          <li class="mcard reveal">
+            <p class="kicker">01 · Appel offert · 30 min</p>
+            <h3>30 minutes pour trouver où part votre temps.</h3>
+            <p>Vous nous racontez vos journées. On repère en direct les tâches qui vous coûtent le plus, et ce qu'on peut automatiser tout de suite.</p>
+            <div class="mcard__visual" aria-hidden="true">
+              <div class="week">
+                <p class="week__head"><b>Votre semaine type</b><span>35 h</span></p>
+                <div class="week__bar"><i style="--w:17.1%; --k:0"></i><i style="--w:11.4%; --k:1"></i><i style="--w:5.7%; --k:2"></i></div>
+                <ul class="week__legend">
+                  <li><i></i>Saisie des factures<b>6 h</b></li>
+                  <li><i></i>Gestion du planning<b>4 h</b></li>
+                  <li><i></i>Relances clients<b>2 h</b></li>
+                  <li class="is-rest"><i></i>Le reste de votre travail<b>23 h</b></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <!-- 02 -->
+          <li class="mcard reveal" style="--d:.1s">
+            <p class="kicker">02 · Proposition sur devis</p>
+            <h3>Un plan chiffré en heures gagnées.</h3>
+            <p>Exemple pour une entreprise de plomberie&nbsp;: les factures fournisseurs saisies seules en compta, le planning des techniciens prêt chaque vendredi, les impayés relancés automatiquement. Avec le temps gagné sur chaque point et un devis clair.</p>
+            <div class="mcard__visual" aria-hidden="true">
+              <div class="plan">
+                <p class="plan__head"><span class="logo logo--xs"><span class="logo__e">é</span>pure</span><span>Proposition · Plomberie Garonne</span></p>
+                <ul class="plan__rows">
+                  <li style="--w:100%"><span>Factures fournisseurs en compta</span><i></i><b>6 h</b></li>
+                  <li style="--w:67%"><span>Planning des techniciens</span><i></i><b>4 h</b></li>
+                  <li style="--w:33%"><span>Relances des impayés</span><i></i><b>2 h</b></li>
+                </ul>
+                <p class="plan__total"><span>Temps rendu</span><b>≈ 12 h / semaine</b></p>
+                <p class="plan__budget"><span>Budget</span><b>Sur devis</b></p>
+              </div>
+            </div>
+          </li>
+
+          <!-- 03 -->
+          <li class="mcard reveal">
+            <p class="kicker">03 · Construction</p>
+            <h3>Vous testez sur vos vraies données.</h3>
+            <p>Semaine 1, on se connecte à votre boîte mail et à votre logiciel comptable. Semaine 2, vous voyez vos 20 premières factures saisies toutes seules. Semaine 3, on passe tout le mois de novembre et vous corrigez ce qui cloche. Semaine 4, c'est en service.</p>
+            <div class="mcard__visual" aria-hidden="true">
+              <div class="gantt">
+                <div class="gantt__weeks"><span></span><span>S1</span><span>S2</span><span>S3</span><span>S4</span></div>
+                <div class="gantt__row"><span>Accès mail + compta</span><i style="--s:1; --e:2; --k:0"></i></div>
+                <div class="gantt__row"><span>20 factures de test</span><i style="--s:1.6; --e:3; --k:1"></i></div>
+                <div class="gantt__row"><span>Tout novembre vérifié</span><i class="is-you" style="--s:2.6; --e:4.2; --k:2"></i></div>
+                <div class="gantt__row"><span>Mise en service</span><i class="is-end" style="--s:4.2; --e:5; --k:3"></i></div>
+                <span class="gantt__today"></span>
+              </div>
+            </div>
+          </li>
+
+          <!-- 04 -->
+          <li class="mcard reveal" style="--d:.1s">
+            <p class="kicker">04 · Mise en service et suivi</p>
+            <h3>Ça tourne. Vous récupérez vos heures.</h3>
+            <p>Chaque mois, vous recevez un bilan simple&nbsp;: 212 factures saisies sans vous, 64 rendez-vous confirmés par SMS, 38 impayés relancés à temps. Votre équipe est formée, et on attaque la tâche suivante.</p>
+            <div class="mcard__visual" aria-hidden="true">
+              <div class="live">
+                <div class="live__panel">
+                  <p class="live__label">Temps gagné ce mois</p>
+                  <p class="live__big"><span class="count" data-count="46">0</span>&nbsp;h</p>
+                  <div class="live__bars"><i style="--v:22%"></i><i style="--v:35%"></i><i style="--v:31%"></i><i style="--v:48%"></i><i style="--v:56%"></i><i style="--v:63%"></i><i style="--v:78%"></i><i style="--v:94%"></i></div>
+                </div>
+                <ul class="live__list">
+                  <li><span>Factures saisies</span><b>212</b></li>
+                  <li><span>RDV confirmés</span><b>64</b></li>
+                  <li><span>Impayés relancés</span><b>38</b></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <p class="method__note reveal">Vous suivez le projet de bout en bout, sans avoir à gérer la partie technique.</p>
+      </div>
+    </section>
+
+    <!-- ========== FONDATEUR ========== -->
+    <section class="section section--soft" id="fondateur">
+      <div class="container">
+        <div class="center-head">
+          <h2 class="title reveal">Derrière Épure, une personne<br />qui <span class="hl">connaît votre projet.</span></h2>
+          <p class="lead reveal">Vous échangez directement avec celui qui conçoit et construit vos automatisations, du premier appel jusqu'au suivi.</p>
+        </div>
+
+        <div class="founder reveal">
+          <div class="profile">
+            <div class="profile__banner">
+              <span class="logo logo--sm"><span class="logo__e">é</span>pure</span>
+              <p class="profile__headline"><span class="hl">Épure</span>, votre agence IA pour automatiser votre activité.</p>
+              <p class="profile__sub">Automatisation, agents IA et solutions sur-mesure pour faire <span class="hl">gagner du temps</span> à votre entreprise.</p>
+            </div>
+            <div class="profile__body">
+              <div class="profile__avatar"><img src="assets/lorenzo.jpg" alt="Lorenzo Cirichelli, fondateur d'Épure" width="300" height="300" loading="lazy" /></div>
+              <p class="profile__name">Lorenzo Cirichelli</p>
+              <p class="profile__role">Fondateur d'Épure · Toulouse</p>
+              <span class="profile__status"><i></i>Disponible pour un appel</span>
+            </div>
+          </div>
+
+          <div class="founder__copy">
+            <p class="kicker">Fondateur d'Épure</p>
+            <p class="founder__name"><span>Lorenzo</span><b>Cirichelli</b></p>
+            <p>J'ai créé Épure à Toulouse pour aider les entreprises à se débarrasser des tâches répétitives qui leur prennent des heures chaque semaine, et à remettre ce temps sur leurs clients.</p>
+            <p>Je commence toujours par regarder comment vous travaillez au quotidien et ce qui vous ralentit. Ensuite seulement, je construis la solution, et je vous montre chaque étape avant la mise en service.</p>
+            <p>Une fois que tout tourne, je reste disponible pour ajuster ce qui doit l'être. Vos données restent chez vous, et tout ce qui est construit vous appartient.</p>
+            <a href="#rdv" class="btn btn--green founder__cta">
+              <svg class="ico" aria-hidden="true"><use href="#i-cal" /></svg>
+              Parler avec Lorenzo
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== RÉSERVATION ========== -->
+    <section class="section book" id="rdv">
+      <div class="container">
+        <div class="center-head">
+          <p class="kicker reveal">L'appel offert</p>
+          <h2 class="title reveal">30 minutes pour parler de la tâche<br />qui vous <span class="hl">fait perdre du temps.</span></h2>
+          <p class="lead reveal">Choisissez un créneau. On regarde ensemble ce qui peut être automatisé chez vous et ce que ça vous ferait gagner. Offert, en visio.</p>
+        </div>
+
+        <div class="booker reveal" id="booker">
+          <aside class="booker__info">
+            <div class="booker__who">
+              <img src="assets/lorenzo.jpg" alt="" width="300" height="300" loading="lazy" />
+              <div><b>Lorenzo Cirichelli</b><span>Épure</span></div>
+            </div>
+            <p class="booker__title">Appel découverte</p>
+            <ul class="booker__meta">
+              <li><svg aria-hidden="true"><use href="#i-cal" /></svg>30 minutes</li>
+              <li><svg aria-hidden="true" viewBox="0 0 20 20"><rect x="2.5" y="5" width="10.5" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m13 9 4.5-2.5v7L13 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Visio, le lien vous est envoyé</li>
+              <li><svg aria-hidden="true"><use href="#i-check" /></svg>Offert, sans engagement</li>
+            </ul>
+            <p class="booker__picked" id="picked" hidden></p>
+          </aside>
+
+          <!-- Étape 1 : date et heure -->
+          <div class="booker__pick" id="step-pick">
+            <div class="cal">
+              <div class="cal__head">
+                <p class="cal__month" id="cal-month">Décembre 2026</p>
+                <div class="cal__nav">
+                  <button type="button" id="cal-prev" aria-label="Mois précédent"><svg viewBox="0 0 20 20"><path d="m12 5-5 5 5 5" /></svg></button>
+                  <button type="button" id="cal-next" aria-label="Mois suivant"><svg viewBox="0 0 20 20"><path d="m8 5 5 5-5 5" /></svg></button>
+                </div>
+              </div>
+              <div class="cal__week" aria-hidden="true"><span>lun</span><span>mar</span><span>mer</span><span>jeu</span><span>ven</span><span>sam</span><span>dim</span></div>
+              <div class="cal__grid" id="cal-grid" aria-label="Choisir une date"></div>
+            </div>
+            <div class="slots">
+              <p class="slots__day" id="slots-day">Choisissez un jour</p>
+              <div class="slots__list" id="slots-list">
+                <p class="slots__empty">Les créneaux disponibles s'affichent ici.</p>
+              </div>
+              <div class="propose">
+                <button type="button" class="propose__toggle" id="propose-toggle" aria-expanded="false" aria-controls="propose-box">Aucun créneau ne vous va&nbsp;? <u>Proposez un horaire</u></button>
+                <div class="propose__box" id="propose-box" hidden>
+                  <label class="propose__label" for="propose-time">Votre horaire, ce jour-là</label>
+                  <div class="propose__row">
+                    <select id="propose-time"></select>
+                    <button type="button" class="propose__ok" id="propose-ok">Proposer</button>
+                  </div>
+                  <p class="propose__hint">De 00 h à 23 h 30. On vous confirme l'horaire par email.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Étape 2 : coordonnées -->
+          <form class="booker__form" id="contact-form" novalidate hidden>
+            <button type="button" class="back" id="back"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m12 5-5 5 5 5" /></svg>Changer de créneau</button>
+            <div class="form__row">
+              <label class="field"><span>Nom *</span><input type="text" name="name" autocomplete="name" required /></label>
+              <label class="field"><span>Entreprise *</span><input type="text" name="company" autocomplete="organization" required /></label>
+            </div>
+            <div class="form__row">
+              <label class="field"><span>Email *</span><input type="email" name="email" autocomplete="email" required /></label>
+              <label class="field"><span>Téléphone</span><input type="tel" name="phone" autocomplete="tel" /></label>
+            </div>
+            <label class="field">
+              <span>Quelle tâche aimeriez-vous automatiser&nbsp;? *</span>
+              <textarea name="message" rows="3" required placeholder="Ex. : on ressaisit chaque facture fournisseur à la main dans notre logiciel comptable…"></textarea>
+            </label>
+            <input type="hidden" name="slot" id="slot-input" />
+            <input type="hidden" name="_subject" value="Nouvelle réservation d'appel · Épure" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <button type="submit" class="btn btn--green btn--lg btn--block">
+              Confirmer mon créneau
+              <svg class="ico" aria-hidden="true"><use href="#i-arrow" /></svg>
+            </button>
+            <p class="form__legal">Vos informations servent uniquement à préparer l'appel et ne sont jamais revendues. <a href="confidentialite.html">Vos données et vos droits</a></p>
+          </form>
+
+          <div class="booker__done" id="booked" role="status" aria-live="polite" hidden>
+            <div class="form__check"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10" /></svg></div>
+            <p><b>C'est noté&nbsp;!</b><br /><span id="booked-slot"></span><br /><span id="booked-note">Vous recevez la confirmation et le lien de visio par email.</span></p>
+          </div>
+        </div>
+
+        <ul class="ticks ticks--lg book__ticks reveal">
+          <li>Réponse sous 24 h ouvrées</li>
+          <li>Un chiffrage clair avant tout engagement</li>
+          <li>Le temps gagné mesuré chaque mois</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="section section--soft" id="faq">
+      <div class="container faq">
+        <div class="faq__intro">
+          <h2 class="title reveal">Vos questions,<br /><span class="hl">nos réponses.</span></h2>
+          <p class="lead reveal">Une autre question&nbsp;? <a href="#" data-whatsapp target="_blank" rel="noopener" class="link">Écrivez-nous sur WhatsApp</a>, on répond vite.</p>
+        </div>
+
+        <div class="faq__list">
+          <div class="qa reveal">
+            <button class="qa__q" aria-expanded="false">Combien coûte une automatisation&nbsp;?<span class="qa__icon" aria-hidden="true"></span></button>
+            <div class="qa__a"><div><p>Chaque projet est chiffré sur devis&nbsp;: le prix dépend de la tâche, du volume et des outils à connecter. Après l'appel offert, vous recevez une proposition claire, avec le budget et le temps gagné attendu, avant tout engagement.</p></div></div>
+          </div>
+          <div class="qa reveal">
+            <button class="qa__q" aria-expanded="false">Comment se passe l'appel offert&nbsp;?<span class="qa__icon" aria-hidden="true"></span></button>
+            <div class="qa__a"><div><p>30 minutes en visio, sans engagement. Vous nous décrivez votre activité et ce qui vous prend du temps, on repère ensemble ce qui peut être automatisé. Vous repartez avec des pistes concrètes, que vous donniez suite ou non.</p></div></div>
+          </div>
+          <div class="qa reveal">
+            <button class="qa__q" aria-expanded="false">L'IA va-t-elle remplacer mes équipes&nbsp;?<span class="qa__icon" aria-hidden="true"></span></button>
+            <div class="qa__a"><div><p>Non. On automatise des tâches répétitives précises. Vos équipes gardent les décisions et passent le temps libéré sur le travail qui compte&nbsp;: vos clients et le développement de l'entreprise.</p></div></div>
+          </div>
+          <div class="qa reveal">
+            <button class="qa__q" aria-expanded="false">Est-ce que ça marche avec mes outils actuels&nbsp;?<span class="qa__icon" aria-hidden="true"></span></button>
+            <div class="qa__a"><div><p>Oui, c'est le principe. Nous nous branchons sur ce que vous utilisez déjà (messagerie, tableurs, CRM, logiciel comptable, site web) plutôt que de tout remplacer.</p></div></div>
+          </div>
+          <div class="qa reveal">
+            <button class="qa__q" aria-expanded="false">Et la sécurité de mes données&nbsp;?<span class="qa__icon" aria-hidden="true"></span></button>
+            <div class="qa__a"><div><p>Vos données ne servent qu'à votre projet. Nous privilégions des solutions hébergées en Europe, conformes au RGPD, et vous gardez la propriété de tous les accès et de tout ce qui est construit.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== BANDEAU + FOOTER ========== -->
+  <div class="band" aria-hidden="true">
+    <div class="band__track">
+      <span>Factures &amp; documents</span><span>Emails &amp; relances</span><span>Reporting</span><span>Agents IA</span><span>Prospection &amp; CRM</span><span>Logiciels sur-mesure</span><span>Plannings &amp; heures</span>
+    </div>
+    <div class="band__track">
+      <span>Factures &amp; documents</span><span>Emails &amp; relances</span><span>Reporting</span><span>Agents IA</span><span>Prospection &amp; CRM</span><span>Logiciels sur-mesure</span><span>Plannings &amp; heures</span>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#top" class="logo logo--sm" aria-label="Épure, retour en haut"><span class="logo__e">é</span>pure</a>
+        <p>Automatisation et agents IA, à Toulouse.</p>
+        <a href="#rdv" class="btn btn--green btn--sm">Réserver mon appel offert</a>
+      </div>
+      <nav class="footer__col" aria-label="Pied de page">
+        <p class="footer__label">Navigation</p>
+        <a href="#solutions">Solutions</a>
+        <a href="#exemple">Exemple</a>
+        <a href="#methode">Méthode</a>
+        <a href="#fondateur">Fondateur</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="footer__col">
+        <p class="footer__label">Contact</p>
+        <a href="#" data-whatsapp target="_blank" rel="noopener">WhatsApp</a>
+        <a href="#rdv">Réserver un appel</a>
+        <span>Toulouse · partout en France</span>
+      </div>
+      <div class="footer__col">
+        <p class="footer__label">Écrivez-nous</p>
+        <a class="wa wa--lg" data-whatsapp href="#" target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp"><svg aria-hidden="true"><use href="#i-wa" /></svg></a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year">2026</span> Épure · Toulouse, France</span>
+      <span class="footer__legal"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a></span>
+    </div>
+  </footer>
+
+  <a class="wa-float" data-whatsapp href="#" target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp">
+    <svg aria-hidden="true"><use href="#i-wa" /></svg>
+  </a>
+
+  <script src="script.js?v=48" defer></script>
+</body>
+</html>
