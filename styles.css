@@ -1588,3 +1588,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 @media (max-width: 360px) {
   .nav__right > .wa { display: none; } /* le bouton WhatsApp flottant reste visible */
 }
+
+/* Bouton d'envoi : état « Envoi en cours… » */
+.btn.is-loading { cursor: progress; opacity: 1; }
+.btn .spinner {
+  width: 18px; height: 18px; flex: none;
+  border-radius: 50%;
+  border: 2.5px solid currentColor; border-right-color: transparent;
+  animation: spin .8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .btn .spinner { animation-duration: 2.4s; } }

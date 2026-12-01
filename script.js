@@ -339,19 +339,39 @@ form.addEventListener("submit", async (e) => {
   if (firstInvalid) { firstInvalid.focus(); return; }
 
   const submit = $("button[type=submit]", form);
+  const submitHTML = submit.innerHTML;
   submit.disabled = true;
+  submit.classList.add("is-loading");
+  submit.setAttribute("aria-busy", "true");
+  submit.innerHTML = '<span class="spinner" aria-hidden="true"></span><span class="btn__label">Envoi en cours…</span>';
+  // Si l'envoi traîne, on rassure le visiteur
+  const slowTimer = setTimeout(() => {
+    const label = $(".btn__label", submit);
+    if (label) label.textContent = "Encore quelques secondes…";
+  }, 6000);
+  const resetSubmit = () => {
+    clearTimeout(slowTimer);
+    submit.disabled = false;
+    submit.classList.remove("is-loading");
+    submit.removeAttribute("aria-busy");
+    submit.innerHTML = submitHTML;
+  };
 
   if (FORM_ENDPOINT) {
     try {
+      const ctrl = new AbortController();
+      const abort = setTimeout(() => ctrl.abort(), 90000);
       const res = await fetch(FORM_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        signal: ctrl.signal,
       });
+      clearTimeout(abort);
       if (!res.ok) throw new Error(res.statusText);
     } catch {
-      submit.disabled = false;
-      alert("L'envoi n'a pas fonctionné. Réessayez dans un instant.");
+      resetSubmit();
+      alert("L'envoi n'a pas fonctionné. Réessayez dans un instant ou écrivez-nous sur WhatsApp.");
       return;
     }
   } else {
@@ -362,6 +382,7 @@ form.addEventListener("submit", async (e) => {
   $("#booked-note").textContent = proposed
     ? "On vérifie cet horaire et on vous confirme par email, avec le lien de visio."
     : "Vous recevez la confirmation et le lien de visio par email.";
+  resetSubmit();
   form.hidden = true;
   booked.hidden = false;
 });
