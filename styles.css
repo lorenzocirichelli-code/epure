@@ -1577,3 +1577,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* Champ piège anti-spam, invisible pour les visiteurs */
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .legal .pending { color: var(--text-soft); font-style: italic; }
+
+/* Très petits écrans (≤ 360 px) : rien ne doit déborder */
+@media (max-width: 1080px) {
+  .booker { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 860px) {
+  .booker__pick { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 360px) {
+  .nav__right > .wa { display: none; } /* le bouton WhatsApp flottant reste visible */
+}
